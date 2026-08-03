@@ -1,0 +1,6 @@
+
+Folder: C:\DirectoryScanner
+.gitignore | Size: 0 bytes | Extension:  | Last Modified: 2026-08-03 07:12:03
+output.txt | Size: 3619 bytes | Extension: .txt | Last Modified: 2026-08-03 07:45:24
+README.md | Size: 0 bytes | Extension: .md | Last Modified: 2026-08-03 07:07:45
+scanner.py | Size: 1489 bytes | Extension: .py | Last Modified: 2026-08-03 07:53:03
